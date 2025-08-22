@@ -87,7 +87,7 @@ section {
   min-width: 15rem;
   aspect-ratio: 1/1;
   border-radius: 50%;
-  background-color: var(--violet-blue);
+  background: linear-gradient(to bottom, var(--violet-blue), var(--persian-blue));
 }
 
 .total-percentage {
