@@ -8,8 +8,7 @@ fetch("data.json")
     const summaryRows = document.querySelector("#summary-rows");
 
     data.forEach((obj) => {
-      console.log(obj);
-
+      
       totalMarks += obj.score;
 
       let rowHtml = `
